@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel | Brutehost</title>
+  <meta name="theme-color" content="#012570">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="panel.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="app">
+    <aside class="side on-navy" id="side" data-side>
+      <div class="side__top">
+        <a class="brand brand--light" href="index.html" aria-label="Brutehost, inicio"><img src="assets/logo-white.png" alt="" width="42" height="32"><span>Brutehost</span></a>
+        <button class="side__close" type="button" aria-label="Cerrar menú" data-side-close><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </div>
+      <a class="newbtn" href="registro.html" data-new><span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-plus"/></svg>Nuevo servicio</span></a>
+      <p class="side__label" id="svc-label">Tus servicios</p>
+      <nav class="svc-list" aria-labelledby="svc-label" data-svc-list></nav>
+      <nav class="side__links" aria-label="Cuenta">
+        <button type="button" data-view="billing"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-receipt"/></svg>Facturación</button>
+        <a href="index.html#soporte"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-chat"/></svg>Soporte</a>
+        <button type="button" data-view="account"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-user"/></svg>Mi cuenta</button>
+      </nav>
+      <div class="me">
+        <span class="me__avatar" aria-hidden="true" data-me-initial>B</span>
+        <span class="me__name"><b data-me-name>Usuario</b><small data-me-via>Plan Free</small></span>
+        <button class="me__out" type="button" aria-label="Cerrar sesión" data-logout><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-logout"/></svg></button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="mtop">
+        <button class="mtop__menu" type="button" aria-label="Abrir menú" aria-controls="side" aria-expanded="false" data-side-open><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-menu"/></svg></button>
+        <a class="brand" href="index.html" aria-label="Brutehost, inicio"><img src="assets/logo.png" alt="" width="36" height="27"><span>Brutehost</span></a>
+      </header>
+      <main class="view" data-root tabindex="-1">
+        <noscript><p>El panel necesita JavaScript activado.</p></noscript>
+      </main>
+    </div>
+  </div>
+
+  <dialog class="dialog" data-delete-dialog aria-labelledby="del-title">
+    <form method="dialog" class="dialog__box" data-delete-form>
+      <h2 class="display dialog__title" id="del-title">¿Eliminar servicio?</h2>
+      <p>Se borran sus archivos y no se puede deshacer. Escribe <b data-del-name></b> para confirmar.</p>
+      <div class="field"><label for="del-confirm" class="visually-hidden">Nombre del servicio</label><div class="input-wrap"><input id="del-confirm" autocomplete="off" spellcheck="false"></div></div>
+      <div class="dialog__actions">
+        <button class="btn btn--line" value="cancel" type="submit" formnovalidate><span>Cancelar</span></button>
+        <button class="btn btn--danger" value="ok" type="submit" data-del-ok disabled><span>Eliminar</span></button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="common.js"></script>
+  <script src="panel.js" defer></script>
+</body>
+</html>

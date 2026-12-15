@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brutehost | Hosting brutalmente gratis para Discord, webs y Minecraft</title>
+  <meta name="description" content="Hosting gratis para bots de Discord, páginas web y servidores de Minecraft. Sin tarjeta, sin vencimiento, con panel propio y soporte humano.">
+  <meta name="theme-color" content="#012570">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <header class="nav" data-nav>
+    <div class="container nav__inner">
+      <a class="brand" href="index.html" aria-label="Brutehost, inicio"><img src="assets/logo.png" alt="" width="42" height="32"><span>Brutehost</span></a>
+      <nav class="nav__links" aria-label="Principal">
+        <a class="link" href="#servicios">Servicios</a>
+        <a class="link" href="#factura">Precio</a>
+        <a class="link" href="#infraestructura">Infraestructura</a>
+        <a class="link" href="#soporte">Soporte</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="link" href="ingresar.html" data-when-signed-out>Área de clientes</a>
+        <a class="link" href="panel.html" data-when-signed-in hidden>Ir a mi panel</a>
+        <a class="btn btn--primary btn--sm" href="registro.html" data-magnetic><span>Empezar gratis</span></a>
+        <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-menu-toggle><span></span><span></span></button>
+      </div>
+    </div>
+    <div class="menu" id="menu" hidden>
+      <a href="#servicios">Servicios</a>
+      <a href="#factura">Precio</a>
+      <a href="#infraestructura">Infraestructura</a>
+      <a href="#soporte">Soporte</a>
+      <a href="ingresar.html">Área de clientes</a>
+      <a href="registro.html">Empezar gratis</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: the logo, built from the three services; its blue piece starts you off -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 class="display hero__title">Hosting brutalmente gratis.</h1>
+          <p class="hero__lead">Bots de Discord, webs y servidores de Minecraft online, sin pagar nada.</p>
+          <p class="hero__note">Sin tarjeta. Sin vencimiento. Soporte humano en Discord.</p>
+        </div>
+
+        <nav class="stack" aria-label="Elige qué quieres alojar">
+          <a class="slab" style="--i:0" href="registro.html?s=discord">
+            <span class="slab__face">
+              <svg class="slab__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg>
+              <span class="slab__text"><b>Bots de Discord</b><small>Node.js, Python y Java, online 24/7</small></span>
+              <svg class="slab__arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </span>
+          </a>
+          <a class="slab" style="--i:1" href="registro.html?s=minecraft">
+            <span class="slab__face">
+              <svg class="slab__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-cube"/></svg>
+              <span class="slab__text"><b>Minecraft</b><small>Java y Bedrock, con plugins y mods</small></span>
+              <svg class="slab__arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </span>
+          </a>
+          <a class="slab" style="--i:2" href="registro.html?s=web">
+            <span class="slab__face">
+              <svg class="slab__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-globe"/></svg>
+              <span class="slab__text"><b>Páginas web</b><small>HTML y PHP, con SSL y subdominio</small></span>
+              <svg class="slab__arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </span>
+          </a>
+          <div class="stack__base" style="--i:3">
+            <a class="slab slab--blue" href="registro.html" data-magnetic>
+              <span class="slab__face"><span class="slab__text"><b>Empezar gratis</b></span><svg class="slab__arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="slab slab--line" href="ingresar.html">
+              <span class="slab__face"><span class="slab__text"><b>Ya tengo cuenta</b></span></span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <!-- What runs here: a slanted band -->
+    <div class="band" aria-label="Software compatible">
+      <div class="band__track" data-marquee>
+        <ul class="band__list">
+          <li>Paper</li><li>Fabric</li><li>Forge</li><li>Vanilla</li><li>Bedrock</li><li>discord.js</li><li>discord.py</li><li>Node.js</li><li>Python</li><li>Java</li><li>PHP</li><li>HTML</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SERVICES: pick one, the stage shows it -->
+    <section class="showcase" id="servicios">
+      <div class="container">
+        <h2 class="display section-title" data-reveal>Tres cosas.<br>Las tres gratis.</h2>
+        <div class="showcase__grid" data-reveal>
+          <div class="picker" role="tablist" aria-label="Servicios" data-picker>
+            <button role="tab" id="t-mc" aria-controls="p-mc" aria-selected="true" data-show="minecraft"><span>Minecraft</span></button>
+            <button role="tab" id="t-dc" aria-controls="p-dc" aria-selected="false" tabindex="-1" data-show="discord"><span>Discord</span></button>
+            <button role="tab" id="t-web" aria-controls="p-web" aria-selected="false" tabindex="-1" data-show="web"><span>Web</span></button>
+          </div>
+
+          <div class="stage">
+            <div class="stage__frame" data-tilt>
+              <img class="stage__pic is-on" data-pic="minecraft" src="assets/img/minecraft.webp" width="1400" height="741" alt="Paisaje de Minecraft con un río, árboles y playa de arena">
+              <div class="stage__pic dc" data-pic="discord" role="img" aria-label="Un bot alojado en Brutehost respondiendo en Discord">
+                <div class="dc__msg"><span class="dc__avatar dc__avatar--user" aria-hidden="true">M</span><div><p class="dc__who">Martina <small>hoy a las 21:04</small></p><p><span class="dc__cmd">/estado</span></p></div></div>
+                <div class="dc__msg"><span class="dc__avatar" aria-hidden="true"><img src="assets/logo-white.png" alt="" width="26" height="20"></span><div><p class="dc__who">MiBot <span class="dc__tag">BOT</span> <small>hoy a las 21:04</small></p><div class="dc__embed"><p class="dc__embed-title">Todo funcionando</p><p>Ping: 38 ms<br>En línea desde hace 14 días<br>Alojado en Brutehost</p></div></div></div>
+              </div>
+              <img class="stage__pic" data-pic="web" src="assets/img/code.webp" width="1280" height="960" loading="lazy" alt="Código de una página web en un monitor">
+            </div>
+
+            <div class="stage__copy" id="p-mc" role="tabpanel" aria-labelledby="t-mc" data-panel="minecraft">
+              <p>Java o Bedrock, con el software que quieras. Comparte la IP y juega con tus amigos hoy.</p>
+              <ul class="ticks"><li>Paper, Spigot, Forge, Fabric, Vanilla</li><li>Consola en vivo y gestor de archivos</li><li>Copias de seguridad de tu mundo</li></ul>
+              <a class="btn btn--ink" href="registro.html?s=minecraft"><span>Crear mi servidor</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="stage__copy" id="p-dc" role="tabpanel" aria-labelledby="t-dc" data-panel="discord" hidden>
+              <p>Tu bot sigue online aunque apagues la PC. Sube el código, pon tu token y listo.</p>
+              <ul class="ticks"><li>Node.js, Python, Java y más</li><li>Reinicio automático si se cae</li><li>Tokens guardados como variables privadas</li></ul>
+              <a class="btn btn--ink" href="registro.html?s=discord"><span>Alojar mi bot</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="stage__copy" id="p-web" role="tabpanel" aria-labelledby="t-web" data-panel="web" hidden>
+              <p>Tu portafolio, la web de tu servidor o tu proyecto, publicada con HTTPS desde el primer minuto.</p>
+              <ul class="ticks"><li>HTML, PHP y sitios estáticos</li><li>Subdominio gratis o tu propio dominio</li><li>Certificado SSL automático</li></ul>
+              <a class="btn btn--ink" href="registro.html?s=web"><span>Publicar mi web</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICE: the receipt -->
+    <section class="bill" id="factura">
+      <div class="container bill__grid">
+        <div class="bill__head" data-reveal>
+          <h2 class="display section-title">Tu factura:<br>$0.</h2>
+          <p class="section-lead">Esto pagas cada mes por un servicio gratis. Elige uno y revisa la cuenta.</p>
+          <div class="seg" role="tablist" aria-label="Servicio de la factura" data-seg>
+            <button role="tab" aria-selected="true" data-bill="minecraft">Minecraft</button>
+            <button role="tab" aria-selected="false" tabindex="-1" data-bill="discord">Bot</button>
+            <button role="tab" aria-selected="false" tabindex="-1" data-bill="web">Web</button>
+          </div>
+        </div>
+
+        <article class="receipt" data-reveal aria-label="Factura de ejemplo">
+          <header class="receipt__top">
+            <img src="assets/logo-white.png" alt="" width="40" height="30">
+            <span>Factura de ejemplo</span>
+          </header>
+          <p class="receipt__plan" data-bill-plan>Plan Free, Minecraft</p>
+          <ul class="receipt__lines" data-bill-lines>
+            <li><span>Memoria RAM 2 GB</span><b>$0,00</b></li>
+            <li><span>Disco 5 GB NVMe</span><b>$0,00</b></li>
+            <li><span>Hasta 10 jugadores</span><b>$0,00</b></li>
+            <li><span>Protección DDoS</span><b>$0,00</b></li>
+            <li><span>Copias de seguridad</span><b>$0,00</b></li>
+            <li><span>Panel y soporte</span><b>$0,00</b></li>
+          </ul>
+          <p class="receipt__total"><span>Total al mes</span><b>$0,00</b></p>
+          <a class="btn btn--primary btn--lg btn--block" href="registro.html?s=minecraft" data-bill-cta data-magnetic><span>Pagar $0 y empezar</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- INFRA -->
+    <section class="infra on-navy" id="infraestructura">
+      <div class="container infra__grid">
+        <div class="infra__head" data-reveal>
+          <h2 class="display section-title">Gratis no significa frágil.</h2>
+          <p class="section-lead">El plan gratis corre en el mismo hardware y la misma red que cualquier cliente.</p>
+        </div>
+        <figure class="infra__photo" data-reveal>
+          <img src="assets/img/racks.webp" width="1600" height="1067" loading="lazy" alt="Racks de servidores con luces de estado azules, rojas y verdes">
+        </figure>
+        <ol class="facts" data-reveal>
+          <li class="fact"><svg class="fact__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg><h3>Protección DDoS</h3><p>Filtrado de ataques en todos los servicios, sin costo extra.</p></li>
+          <li class="fact"><svg class="fact__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bolt"/></svg><h3>Discos NVMe</h3><p>Mundos que cargan rápido y bots que arrancan en segundos.</p></li>
+          <li class="fact"><svg class="fact__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-restore"/></svg><h3>Copias de seguridad</h3><p>Vuelve a un punto anterior desde el panel.</p></li>
+          <li class="fact"><svg class="fact__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-panel"/></svg><h3>Panel propio</h3><p>Consola, archivos, recursos y reinicios en un lugar.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SUPPORT + FAQ -->
+    <section class="support" id="soporte">
+      <div class="container support__grid">
+        <div class="support__head" data-reveal>
+          <h2 class="display section-title">Te responde una persona.</h2>
+          <p class="section-lead">Nada de bots contestando tickets. Escríbenos en Discord y habla con el equipo.</p>
+          <a class="discord" href="#">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-discord"/></svg>
+            <span><b>Entrar al Discord</b><small>Soporte, novedades y comunidad</small></span>
+            <svg class="discord__arrow" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </div>
+        <div class="faq" data-reveal>
+          <details class="qa"><summary>¿De verdad es gratis?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__body"><div><p>Sí. El plan gratis no tiene costo ni vence, y no pedimos tarjeta para registrarte.</p></div></div></details>
+          <details class="qa"><summary>¿Mi bot o servidor se apaga solo?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__body"><div><p>No. Queda encendido 24/7 y, si se cae por un error de tu código, se reinicia solo.</p></div></div></details>
+          <details class="qa"><summary>¿Puedo usar mods y plugins?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__body"><div><p>Sí. Elige Paper, Spigot, Forge, Fabric o Vanilla y sube tus plugins y mods desde el gestor de archivos.</p></div></div></details>
+          <details class="qa"><summary>¿Puedo conectar mi dominio?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__body"><div><p>Sí. Tu web arranca con un subdominio gratis y puedes apuntar tu dominio cuando quieras.</p></div></div></details>
+          <details class="qa"><summary>¿Qué no está permitido?<span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__body"><div><p>Minería de criptomonedas, spam, contenido ilegal y cualquier uso que afecte a otros clientes.</p></div></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section class="zero">
+      <div class="container zero__inner" data-reveal>
+        <p class="display zero__big" aria-hidden="true">$0</p>
+        <h2 class="display zero__title">Al mes. Para siempre.</h2>
+        <a class="btn btn--ink btn--lg" href="registro.html" data-magnetic><span>Empezar gratis</span><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer on-navy">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="index.html" aria-label="Brutehost, inicio"><img src="assets/logo-white.png" alt="" width="42" height="32"><span>Brutehost</span></a>
+        <p>Hosting gratis para bots de Discord, páginas web y servidores de Minecraft.</p>
+      </div>
+      <nav class="footer__col" aria-label="Servicios"><h2>Servicios</h2><a href="registro.html?s=minecraft">Minecraft</a><a href="registro.html?s=discord">Bots de Discord</a><a href="registro.html?s=web">Páginas web</a></nav>
+      <nav class="footer__col" aria-label="Clientes"><h2>Clientes</h2><a href="ingresar.html">Área de clientes</a><a href="panel.html">Panel de control</a><a href="#soporte">Soporte</a></nav>
+      <nav class="footer__col" aria-label="Legal"><h2>Legal</h2><a href="#">Términos de servicio</a><a href="#">Privacidad</a><a href="#">Uso aceptable</a></nav>
+    </div>
+    <div class="container footer__base">
+      <p>© 2026 Brutehost. Minecraft es una marca de Mojang. Discord es una marca de Discord Inc.</p>
+      <p>Fotografías: <a href="https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg">NOIRLab/NSF/AURA/T. Slovinský</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png">Xbox México</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Programming_code.jpg">Martin Vorel</a> (CC BY-SA 4.0)</p>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="home.js" defer></script>
+</body>
+</html>

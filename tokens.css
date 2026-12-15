@@ -1,0 +1,67 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5.4vw + 0.5rem, 5.5rem);
+  --text-section: clamp(2rem, 3vw + 1rem, 4rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.3125rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-snap: cubic-bezier(0.2, 0.9, 0.1, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1280px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --radius-pill: 999px; --rule-hair: 1px;
+
+  /* Brutehost: everything is cut at the logo's angle */
+  --slant: -22deg;
+  --unslant: 22deg;
+  --tan: 0.404; /* tan(22deg): horizontal offset per pixel of height */
+
+  /* Paper and ink, from the logo */
+  --color-paper: oklch(97.6% 0.007 262);
+  --color-paper-2: oklch(94.6% 0.014 262);
+  --color-paper-3: oklch(90.5% 0.022 262);
+  --color-ink: oklch(26% 0.12 262);
+  --color-ink-2: oklch(38% 0.08 262);
+  --color-muted: oklch(49% 0.045 262);
+  --color-rule: oklch(86% 0.03 262);
+  --color-accent: oklch(53.6% 0.24 261.6);
+  --color-accent-hover: oklch(47% 0.23 262);
+  --color-accent-soft: oklch(92.5% 0.045 262);
+  --color-accent-ink: oklch(100% 0 0);
+  --color-focus: oklch(60% 0.22 262);
+  --color-navy: oklch(30% 0.135 262);
+  --color-navy-2: oklch(21% 0.09 262);
+  --color-navy-3: oklch(36% 0.13 262);
+  --color-on-navy: oklch(97% 0.01 262);
+  --color-on-navy-2: oklch(80% 0.05 262);
+  --color-sky: oklch(79% 0.12 245);
+  --color-white: oklch(100% 0 0);
+
+  /* States */
+  --color-online: oklch(74% 0.17 155);
+  --color-online-ink: oklch(44% 0.12 155);
+  --color-warn: oklch(82% 0.15 85);
+  --color-warn-ink: oklch(50% 0.11 70);
+  --color-error: oklch(54% 0.2 27);
+  --color-error-soft: oklch(95% 0.03 27);
+  --color-success: oklch(50% 0.12 150);
+
+  /* Console and Discord */
+  --color-console: oklch(17% 0.055 262);
+  --color-console-ink: oklch(83% 0.03 262);
+  --color-discord: oklch(55% 0.2 277);
+  --color-discord-bg: oklch(30% 0.012 270);
+  --color-discord-bg-2: oklch(25.5% 0.012 270);
+  --color-discord-ink: oklch(90% 0.01 270);
+  --color-discord-muted: oklch(72% 0.01 270);
+  --color-discord-user: oklch(52% 0.16 30);
+
+  --font-display: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-outlier: var(--font-mono);
+
+  --shadow-hard: 6px 6px 0 var(--color-ink);
+  --shadow-hard-lg: 10px 10px 0 var(--color-ink);
+  --shadow-hard-accent: 8px 8px 0 var(--color-accent);
+  --tracking-display: -0.025em;
+}

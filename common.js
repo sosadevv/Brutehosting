@@ -123,12 +123,46 @@
     $$('[data-magnetic]').forEach((b) => {
       b.addEventListener('pointermove', (e) => {
         const r = b.getBoundingClientRect();
-        b.style.setProperty('--mx', ((e.clientX - r.left - r.width / 2) * 0.16).toFixed(1) + 'px');
-        b.style.setProperty('--my', ((e.clientY - r.top - r.height / 2) * 0.3).toFixed(1) + 'px');
+        const pull = (d, k) => Math.max(-6, Math.min(6, d * k)).toFixed(1) + 'px';
+        b.style.setProperty('--mx', pull(e.clientX - r.left - r.width / 2, 0.12));
+        b.style.setProperty('--my', pull(e.clientY - r.top - r.height / 2, 0.25));
       });
       b.addEventListener('pointerleave', () => { b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px'); });
     });
   }
+
+  /* ---------- Theme ---------- */
+  const root = document.documentElement;
+  const label = (t) => (t === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro');
+  if (!root.dataset.theme) root.dataset.theme = 'light';
+  $$('[data-theme-toggle]').forEach((b) => {
+    b.setAttribute('aria-label', label(root.dataset.theme));
+    b.addEventListener('click', () => {
+      const t = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      root.dataset.theme = t;
+      try { localStorage.setItem('brutehost.theme', t); } catch (e) { /* private mode */ }
+      $$('[data-theme-toggle]').forEach((x) => x.setAttribute('aria-label', label(t)));
+      window.dispatchEvent(new CustomEvent('bh:theme', { detail: t }));
+    });
+  });
+
+  /* ---------- Fit guard: a display word never spills out of its box ---------- */
+  const fit = () => {
+    $$('.display').forEach((el) => {
+      el.style.fontSize = '';
+      const start = parseFloat(getComputedStyle(el).fontSize);
+      let size = start;
+      while (el.scrollWidth > el.clientWidth + 1 && size > start * 0.6) {
+        size *= 0.96;
+        el.style.fontSize = size.toFixed(1) + 'px';
+        if (Math.abs(parseFloat(getComputedStyle(el).fontSize) - size) > 1) { el.style.fontSize = ''; break; }
+      }
+    });
+  };
+  BH.fit = fit;
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(fit);
+  let fitT;
+  window.addEventListener('resize', () => { clearTimeout(fitT); fitT = setTimeout(fit, 120); });
 
   /* ---------- Nav ---------- */
   const nav = $('[data-nav]');

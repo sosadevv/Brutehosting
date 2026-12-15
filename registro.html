@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('brutehost.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Empezar gratis | Brutehost</title>
@@ -17,9 +18,10 @@
   <div class="auth">
     <main class="auth__main">
       <div class="auth__top">
-        <a class="brand" href="index.html" aria-label="Brutehost, inicio"><img src="assets/logo.png" alt="" width="42" height="32"><span>Brutehost</span></a>
+        <a class="brand" href="index.html" aria-label="Brutehost, inicio"><img data-logo src="assets/logo.png" alt="" width="42" height="32"><span>Brutehost</span></a>
         <p data-when-signed-out><span>¿Ya tienes cuenta?</span> <a class="link" href="ingresar.html">Ingresar</a></p>
         <p data-when-signed-in hidden><a class="link" href="panel.html">Volver a mi panel</a></p>
+        <button class="theme" type="button" data-theme-toggle aria-label="Activar modo oscuro"><svg class="theme__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="theme__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
       </div>
 
       <div class="auth__body">

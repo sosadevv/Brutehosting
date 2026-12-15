@@ -44,7 +44,7 @@ body { min-height: 100vh; }
 .choices { display: grid; gap: var(--space-sm); border: 0; margin: 0; padding: 0 0 0 var(--space-lg); }
 .choice { position: relative; display: block; cursor: pointer; }
 .choice input { position: absolute; opacity: 0; pointer-events: none; }
-.choice__face { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border: 2px solid var(--color-ink); background: var(--color-white); color: var(--color-ink); transform: skewX(var(--slant)); transition: transform var(--dur-short) var(--ease-snap), box-shadow var(--dur-short) var(--ease-snap), background-color var(--dur-short), color var(--dur-short); }
+.choice__face { display: flex; align-items: center; gap: var(--space-md); padding: var(--space-md) var(--space-lg); border: 2px solid var(--color-ink); background: var(--color-surface); color: var(--color-ink); transform: skewX(var(--slant)); transition: transform var(--dur-short) var(--ease-snap), box-shadow var(--dur-short) var(--ease-snap), background-color var(--dur-short), color var(--dur-short); }
 .choice__face > * { transform: skewX(var(--unslant)); }
 .choice__face .ico { width: 30px; height: 30px; transition: transform var(--dur-long) var(--ease-snap); }
 .choice__text { display: grid; flex: 1; }
@@ -65,9 +65,9 @@ body { min-height: 100vh; }
 .chips legend { padding: 0; margin-bottom: var(--space-xs); margin-left: calc(var(--space-xs) * -1); font-weight: 600; font-size: 0.9375rem; color: var(--color-ink); }
 .chip { position: relative; cursor: pointer; }
 .chip input { position: absolute; opacity: 0; pointer-events: none; }
-.chip span { display: block; padding: var(--space-xs) var(--space-md); border: 2px solid var(--color-ink); background: var(--color-white); color: var(--color-ink); font-weight: 600; font-size: 0.9375rem; transform: skewX(var(--slant)); transition: transform var(--dur-short) var(--ease-snap), box-shadow var(--dur-short) var(--ease-snap), background-color var(--dur-short), color var(--dur-short); }
-.chip:hover span { transform: skewX(var(--slant)) translate(-2px, -2px); box-shadow: 3px 3px 0 var(--color-ink); }
-.chip input:checked + span { background: var(--color-ink); color: var(--color-white); box-shadow: 3px 3px 0 var(--color-accent); }
+.chip span { display: block; padding: var(--space-xs) var(--space-md); border: 2px solid var(--color-ink); background: var(--color-surface); color: var(--color-ink); font-weight: 600; font-size: 0.9375rem; transform: skewX(var(--slant)); transition: transform var(--dur-short) var(--ease-snap), box-shadow var(--dur-short) var(--ease-snap), background-color var(--dur-short), color var(--dur-short); }
+.chip:hover span { transform: skewX(var(--slant)) translate(-2px, -2px); box-shadow: 3px 3px 0 var(--color-shadow); }
+.chip input:checked + span { background: var(--color-ink); color: var(--color-on-ink); box-shadow: 3px 3px 0 var(--color-accent); }
 .chip input:focus-visible + span { outline: 3px solid var(--color-focus); outline-offset: 3px; }
 
 .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-md); }
@@ -132,3 +132,4 @@ body { min-height: 100vh; }
 @media (prefers-reduced-motion: reduce) {
   .step:not([hidden]) { animation: none; }
 }
+.auth__top p { margin-left: auto; }

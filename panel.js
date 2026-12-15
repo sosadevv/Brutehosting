@@ -474,8 +474,15 @@
   }
 
   /* ---------- Tick: resources and chatter ---------- */
-  const css = getComputedStyle(document.documentElement);
-  const C = { line: css.getPropertyValue('--color-accent').trim(), fill: css.getPropertyValue('--color-accent-soft').trim(), off: css.getPropertyValue('--color-rule').trim() };
+  const C = {};
+  const readColors = () => {
+    const css = getComputedStyle(document.documentElement);
+    C.line = css.getPropertyValue('--color-accent').trim();
+    C.fill = css.getPropertyValue('--color-accent-soft').trim();
+    C.off = css.getPropertyValue('--color-rule').trim();
+  };
+  readColors();
+  window.addEventListener('bh:theme', readColors);
   function spark(canvas, data, on) {
     const dpr = window.devicePixelRatio || 1;
     const w = canvas.clientWidth, h = canvas.clientHeight;

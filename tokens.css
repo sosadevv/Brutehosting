@@ -35,10 +35,15 @@
   --color-on-navy-2: oklch(80% 0.05 262);
   --color-sky: oklch(79% 0.12 245);
   --color-white: oklch(100% 0 0);
+  --color-surface: oklch(100% 0 0);
+  --color-on-ink: oklch(100% 0 0);
+  --color-shadow: oklch(26% 0.12 262);
+  --logo-filter: none;
 
   /* States */
   --color-online: oklch(74% 0.17 155);
   --color-online-ink: oklch(44% 0.12 155);
+  --color-online-fill: oklch(44% 0.12 155);
   --color-warn: oklch(82% 0.15 85);
   --color-warn-ink: oklch(50% 0.11 70);
   --color-error: oklch(54% 0.2 27);
@@ -60,8 +65,35 @@
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --font-outlier: var(--font-mono);
 
-  --shadow-hard: 6px 6px 0 var(--color-ink);
-  --shadow-hard-lg: 10px 10px 0 var(--color-ink);
+  --shadow-hard: 6px 6px 0 var(--color-shadow);
+  --shadow-hard-lg: 10px 10px 0 var(--color-shadow);
   --shadow-hard-accent: 8px 8px 0 var(--color-accent);
   --tracking-display: -0.025em;
+}
+
+/* Dark theme: same logo colours, the paper turns to night navy */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-paper: oklch(17% 0.045 262);
+  --color-paper-2: oklch(20.5% 0.055 262);
+  --color-paper-3: oklch(27% 0.07 262);
+  --color-surface: oklch(22% 0.06 262);
+  --color-ink: oklch(95% 0.018 262);
+  --color-ink-2: oklch(84% 0.035 262);
+  --color-muted: oklch(72% 0.04 262);
+  --color-rule: oklch(34% 0.06 262);
+  --color-on-ink: oklch(17% 0.045 262);
+  --color-shadow: oklch(53.6% 0.24 261.6);
+  --color-accent-soft: oklch(28% 0.1 262);
+  --color-focus: oklch(72% 0.17 255);
+  --color-navy: oklch(30% 0.135 262);
+  --color-navy-2: oklch(13% 0.04 262);
+  --color-navy-3: oklch(38% 0.14 262);
+  --color-online-ink: oklch(78% 0.15 155);
+  --color-warn-ink: oklch(84% 0.13 85);
+  --color-error: oklch(64% 0.2 27);
+  --color-error-soft: oklch(28% 0.07 27);
+  --color-success: oklch(76% 0.14 150);
+  --color-console: oklch(12% 0.04 262);
+  --shadow-hard-accent: 8px 8px 0 oklch(70% 0.16 255);
 }

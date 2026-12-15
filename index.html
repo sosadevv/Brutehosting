@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('brutehost.theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brutehost | Hosting brutalmente gratis para Discord, webs y Minecraft</title>
@@ -16,7 +17,7 @@
 <body>
   <header class="nav" data-nav>
     <div class="container nav__inner">
-      <a class="brand" href="index.html" aria-label="Brutehost, inicio"><img src="assets/logo.png" alt="" width="42" height="32"><span>Brutehost</span></a>
+      <a class="brand" href="index.html" aria-label="Brutehost, inicio"><img data-logo src="assets/logo.png" alt="" width="42" height="32"><span>Brutehost</span></a>
       <nav class="nav__links" aria-label="Principal">
         <a class="link" href="#servicios">Servicios</a>
         <a class="link" href="#factura">Precio</a>
@@ -27,6 +28,7 @@
         <a class="link" href="ingresar.html" data-when-signed-out>Área de clientes</a>
         <a class="link" href="panel.html" data-when-signed-in hidden>Ir a mi panel</a>
         <a class="btn btn--primary btn--sm" href="registro.html" data-magnetic><span>Empezar gratis</span></a>
+        <button class="theme" type="button" data-theme-toggle aria-label="Activar modo oscuro"><svg class="theme__sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="theme__moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg></button>
         <button class="nav__toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú" data-menu-toggle><span></span><span></span></button>
       </div>
     </div>
@@ -175,7 +177,8 @@
           <p class="section-lead">El plan gratis corre en el mismo hardware y la misma red que cualquier cliente.</p>
         </div>
         <figure class="infra__photo" data-reveal>
-          <img src="assets/img/racks.webp" width="1600" height="1067" loading="lazy" alt="Racks de servidores con luces de estado azules, rojas y verdes">
+          <span class="infra__frame"><img src="assets/img/nuestro-rack.jpg" onerror="this.onerror=null;this.src='assets/img/racks.webp';this.alt='Racks de servidores';this.closest('figure').querySelector('figcaption').remove()" width="1500" height="2000" loading="lazy" alt="El rack de Brutehost: firewall Fortinet, switch Cisco, almacenamiento Synology, servidores Supermicro y Dell y un UPS APC"></span>
+          <figcaption>Esta es una foto de nuestro rack, donde están los servidores.</figcaption>
         </figure>
         <ol class="facts" data-reveal>
           <li class="fact"><svg class="fact__icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shield"/></svg><h3>Protección DDoS</h3><p>Filtrado de ataques en todos los servicios, sin costo extra.</p></li>
@@ -230,7 +233,7 @@
     </div>
     <div class="container footer__base">
       <p>© 2026 Brutehost. Minecraft es una marca de Mojang. Discord es una marca de Discord Inc.</p>
-      <p>Fotografías: <a href="https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg">NOIRLab/NSF/AURA/T. Slovinský</a> (CC BY 4.0), <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png">Xbox México</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Programming_code.jpg">Martin Vorel</a> (CC BY-SA 4.0)</p>
+      <p>Fotografías: <a href="https://commons.wikimedia.org/wiki/File:Minecraft_Beta_1.8.1_Gameplay_Screenshot.png">Xbox México</a> (CC BY 3.0), <a href="https://commons.wikimedia.org/wiki/File:Programming_code.jpg">Martin Vorel</a> (CC BY-SA 4.0)</p>
     </div>
   </footer>
 
